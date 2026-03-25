@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
 
+
 # --- Tweakable values ---
 @export var move_speed: float = 200.0   # Horizontal speed
 @export var jump_force: float = 350.0   # Jump strength
@@ -27,9 +28,3 @@ func _physics_process(delta):
 	# Jump
 	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 		velocity.y = -jump_force
-
-	# Wall sliding
-	if not is_on_floor():
-		if $WallCheckLeft.is_colliding() or $WallCheckRight.is_colliding():
-			if velocity.y > wall_slide_speed:
-				velocity.y = wall_slide_speed
