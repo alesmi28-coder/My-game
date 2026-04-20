@@ -1,30 +1,64 @@
 extends CharacterBody2D
 
+@export var SPEED = 300.0
+@export var JUMP_VELOCITY = -400.0
+@export var ACCELERATION : float = 15.0
+@export var JUMPS = 1
+
+enum state {idle, run, jumpup, jumpdown, hurt}
+
+var anim_state = state.idle
+var camera_frozen = false
+
+@onready var animator = $AnimatedSprite2D
+@onready var animation_player = $AnimationPlayer
+
+var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")
 
 
-# --- Tweakable values ---
-@export var move_speed: float = 200.0   # Horizontal speed
-@export var jump_force: float = 350.0   # Jump strength
-@export var gravity: float = 900.0      # Downward force
-@export var wall_slide_speed: float = 40.0  # Slow sliding on walls
-@export var max_health: int = 3         # Player health
 
-# --- Runtime variables ---
-var health: int
-var velocity_y: float = 0.0
+func update_state():
+	if anim_state == state.hurt:
+		return
 
-func _ready():
-	health = max_health
+	if is_on_floor():
+		if velocity == Vector2.ZERO:
+			anim_state = state.idle
+		elif velocity.x != 0:
+			anim_state = state.run
+	else:
+		if velocity.y < 0:
+			print("jumping")
+			anim_state = state.jumpup
+		else:
+			print("falling")
+			anim_state = state.jumpdown
+
+
+
+func _process(delta):
+	if not camera_frozen:
+		var cam = $Camera2D
+		if cam:
+			cam.global_position = global_position
+
 
 func _physics_process(delta):
-	var input_dir = Input.get_axis("ui_left", "ui_right")
-
-	# Horizontal movement
-	velocity.x = input_dir * move_speed
-
 	# Gravity
-	velocity.y += gravity * delta
+	if not is_on_floor():
+		velocity.y += gravity * delta
 
 	# Jump
-	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
-		velocity.y = -jump_force
+	if Input.is_action_just_pressed("ui_up") and is_on_floor():
+		velocity.y = JUMP_VELOCITY
+	# Horizontal movement
+	var direction := Input.get_axis("ui_left", "ui_right")
+	print(direction)
+
+	if direction:
+		velocity.x = move_toward(velocity.x, direction * SPEED, ACCELERATION)
+	else:
+		velocity.x = move_toward(velocity.x, 0, SPEED)
+
+	update_state()
+	move_and_slide()
