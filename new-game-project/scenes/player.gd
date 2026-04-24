@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-@export var SPEED = 300.0
+@export var SPEED = 500.0
 @export var JUMP_VELOCITY = -400.0
 @export var ACCELERATION : float = 15.0
 @export var JUMPS = 1
