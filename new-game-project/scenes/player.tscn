@@ -92,8 +92,8 @@ script = ExtResource("1_g2els")
 [node name="Sprite2D" type="Sprite2D" parent="."]
 
 [node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="."]
-position = Vector2(-4.00001, -102)
-scale = Vector2(12.125, 13.1875)
+position = Vector2(-5, -102)
+scale = Vector2(12.1875, 13.1875)
 sprite_frames = SubResource("SpriteFrames_f1ej7")
 autoplay = "default"
 frame = 1
