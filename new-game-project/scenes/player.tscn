@@ -160,19 +160,19 @@ sprite_frames = SubResource("SpriteFrames_g2els")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_ur7pv")
 autoplay = "default"
-frame = 1
-frame_progress = 0.287373
+frame = 19
+frame_progress = 0.460524
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(-4, -38)
 shape = SubResource("CapsuleShape2D_g2els")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
-position = Vector2(-96, 82)
+position = Vector2(-110, 82)
 shape = SubResource("CircleShape2D_dqkch")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="."]
-position = Vector2(94, 82)
+position = Vector2(110, 82)
 shape = SubResource("CircleShape2D_dqkch")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="."]
