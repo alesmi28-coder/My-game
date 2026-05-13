@@ -58,7 +58,7 @@ func _physics_process(delta):
 
 	# Flip sprite based on direction
 	if direction > 0:
-		animator.flip_h = true
+		animator.flip_h = false #Change to "true" to make player flip
 	elif direction < 0:
 		animator.flip_h = false
 
