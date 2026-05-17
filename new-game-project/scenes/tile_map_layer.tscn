@@ -1,4 +1,4 @@
-[gd_scene load_steps=35 format=4 uid="uid://cpyt4vr5pwvrw"]
+[gd_scene load_steps=34 format=4 uid="uid://cpyt4vr5pwvrw"]
 
 [ext_resource type="PackedScene" uid="uid://ywx4w5w3poxj" path="res://scenes/player.tscn" id="1_okeva"]
 [ext_resource type="Texture2D" uid="uid://dprlc54wyt870" path="res://pixel-art-forest-platformer-tileset/Tiles/Ground_grass_0022_tile.png" id="1_wipo8"]
@@ -13,7 +13,6 @@
 [ext_resource type="Texture2D" uid="uid://cg8sayugnsh50" path="res://pixel-art-forest-platformer-tileset/Tiles/Ground_grass_0024_tile.png" id="7_hul7a"]
 [ext_resource type="Texture2D" uid="uid://dvtmjgraafgoy" path="res://pixel-art-forest-platformer-tileset/Tiles/Ground_grass_0017_tile.png" id="12_spx07"]
 [ext_resource type="PackedScene" uid="uid://qmodwv6aw5ke" path="res://scenes/portal.tscn" id="13_kremv"]
-[ext_resource type="Script" uid="uid://b5vsyvkde8qrq" path="res://scenes/portal.gd" id="14_05o72"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h3b1f"]
 texture = ExtResource("2_46cd8")
@@ -537,7 +536,10 @@ tile_map_data = PackedByteArray("AADGARcAAwAAAAAAAADGARgAAwAAAAEAAADGARkAAwAAAAI
 tile_set = SubResource("TileSet_h3b1f")
 
 [node name="portal" parent="." instance=ExtResource("13_kremv")]
-position = Vector2(9279, 687)
-script = ExtResource("14_05o72")
+position = Vector2(9299, 645)
+
+[node name="Marker2Ddestination" parent="portal" index="2"]
+position = Vector2(-192, -143)
 
 [editable path="player"]
+[editable path="portal"]
