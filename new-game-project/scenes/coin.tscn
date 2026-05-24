@@ -1,0 +1,106 @@
+[gd_scene load_steps=24 format=3 uid="uid://bfuyckhlmib60"]
+
+[ext_resource type="Texture2D" uid="uid://b3onwd86rhdt3" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin1.png" id="1_jsmju"]
+[ext_resource type="Script" uid="uid://bmlfn2mehpf7j" path="res://scenes/coin.gd" id="1_s0mny"]
+[ext_resource type="Texture2D" uid="uid://c47s251fd0hsd" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin2.png" id="2_s0mny"]
+[ext_resource type="Texture2D" uid="uid://h27ep1oc6fle" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin3.png" id="3_7cc30"]
+[ext_resource type="Texture2D" uid="uid://bf13hmbvt8vhy" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin4.png" id="4_rojmm"]
+[ext_resource type="Texture2D" uid="uid://ciuqaqgjkckyu" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin5.png" id="5_ls27i"]
+[ext_resource type="Texture2D" uid="uid://286dxuubqbol" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin6.png" id="6_ssuvv"]
+[ext_resource type="Texture2D" uid="uid://pmf3d4vjfcsm" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin7.png" id="7_6jg3o"]
+[ext_resource type="Texture2D" uid="uid://estlqbob4yeq" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin8.png" id="8_rsyy1"]
+[ext_resource type="Texture2D" uid="uid://dg53gfephrd51" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin9.png" id="9_y8m1o"]
+[ext_resource type="Texture2D" uid="uid://cf6hpfyio3i5n" path="res://dungeon-platformer-pixel-art-tileset/PNG/Items/coin10.png" id="10_sgv4e"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0kllm"]
+atlas = ExtResource("1_jsmju")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxv2l"]
+atlas = ExtResource("2_s0mny")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6o728"]
+atlas = ExtResource("3_7cc30")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_enjic"]
+atlas = ExtResource("4_rojmm")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0uka"]
+atlas = ExtResource("5_ls27i")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_08xd7"]
+atlas = ExtResource("6_ssuvv")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o84n6"]
+atlas = ExtResource("7_6jg3o")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0cs3"]
+atlas = ExtResource("8_rsyy1")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y5nr7"]
+atlas = ExtResource("9_y8m1o")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n82t6"]
+atlas = ExtResource("10_sgv4e")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jsmju"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0kllm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxv2l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6o728")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_enjic")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0uka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_08xd7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o84n6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n0cs3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y5nr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n82t6")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_s0mny"]
+radius = 13.0
+
+[node name="coin" type="Area2D"]
+script = ExtResource("1_s0mny")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_jsmju")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_s0mny")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
