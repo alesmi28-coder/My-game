@@ -557,9 +557,6 @@ shape = SubResource("RectangleShape2D_spx07")
 
 [node name="Node2Dcoin" type="Node2D" parent="."]
 
-[node name="coin4" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
-position = Vector2(-1598, 325)
-
 [node name="coin3" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(-1629, 325)
 
@@ -659,74 +656,86 @@ position = Vector2(7077, 161)
 [node name="coin34" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(6963, 237)
 
-[node name="coin17" parent="." instance=ExtResource("14_kremv")]
+[node name="coin35" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5448, 264)
 
-[node name="coin19" parent="." instance=ExtResource("14_kremv")]
+[node name="coin4" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(-1598, 325)
+
+[node name="coin36" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5491, 215)
 
-[node name="coin20" parent="." instance=ExtResource("14_kremv")]
+[node name="coin37" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5777, 204)
 
-[node name="coin21" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5812, 260)
-
-[node name="coin23" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5782, 262)
-
-[node name="coin24" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5543, 180)
-
-[node name="coin25" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5462, 235)
-
-[node name="coin26" parent="." instance=ExtResource("14_kremv")]
+[node name="coin38" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5392, 291)
 
-[node name="coin28" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5453, 206)
-
-[node name="coin29" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5742, 214)
-
-[node name="coin30" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5797, 293)
-
-[node name="coin31" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5604, 168)
-
-[node name="coin32" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5763, 237)
-
-[node name="coin34" parent="." instance=ExtResource("14_kremv")]
+[node name="coin39" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5408, 262)
 
-[node name="coin18" parent="." instance=ExtResource("14_kremv")]
+[node name="coin40" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5812, 260)
+
+[node name="coin41" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5782, 262)
+
+[node name="coin42" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5543, 180)
+
+[node name="coin43" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5462, 235)
+
+[node name="coin44" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5453, 206)
+
+[node name="coin45" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5742, 214)
+
+[node name="coin46" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5797, 293)
+
+[node name="coin47" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5604, 168)
+
+[node name="coin48" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5763, 237)
+
+[node name="coin49" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5665, 173)
 
-[node name="coin22" parent="." instance=ExtResource("14_kremv")]
+[node name="coin50" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5528, 156)
 
-[node name="coin27" parent="." instance=ExtResource("14_kremv")]
+[node name="coin51" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5721, 193)
 
-[node name="coin33" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5748, 121)
+[node name="coin52" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5586, 139)
 
-[node name="coin35" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5834, 219)
+[node name="coin53" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5648, 143)
 
-[node name="coin36" parent="." instance=ExtResource("14_kremv")]
+[node name="coin54" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5556, 145)
 
-[node name="coin37" parent="." instance=ExtResource("14_kremv")]
-position = Vector2(5794, 164)
+[node name="coin55" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5618, 140)
 
-[node name="coin38" parent="." instance=ExtResource("14_kremv")]
+[node name="coin56" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5502, 169)
 
-[node name="coin39" parent="." instance=ExtResource("14_kremv")]
+[node name="coin57" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
 position = Vector2(5692, 184)
+
+[node name="coin58" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5677, 147)
+
+[node name="coin59" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5732, 164)
+
+[node name="coin60" parent="Node2Dcoin" instance=ExtResource("14_kremv")]
+position = Vector2(5705, 157)
 
 [editable path="player"]
 [editable path="portal"]
