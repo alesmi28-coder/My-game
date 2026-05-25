@@ -79,7 +79,7 @@ radius = 116.0
 height = 232.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_dqkch"]
-radius = 14.1421
+radius = 45.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_qhqgy"]
 radius = 44.0454
@@ -92,7 +92,7 @@ script = ExtResource("1_g2els")
 [node name="Sprite2D" type="Sprite2D" parent="."]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-position = Vector2(-5, -102)
+position = Vector2(-5, -80)
 scale = Vector2(12.1875, 13.1875)
 sprite_frames = SubResource("SpriteFrames_f1ej7")
 autoplay = "default"
@@ -104,11 +104,11 @@ position = Vector2(0, -35)
 shape = SubResource("CapsuleShape2D_g2els")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
-position = Vector2(-140, 65)
+position = Vector2(-130, 30)
 shape = SubResource("CircleShape2D_dqkch")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="."]
-position = Vector2(145, 65)
+position = Vector2(115, 30)
 shape = SubResource("CircleShape2D_dqkch")
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="."]
@@ -117,6 +117,6 @@ shape = SubResource("CircleShape2D_qhqgy")
 one_way_collision_margin = 0.0
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="."]
-position = Vector2(135, 30)
+position = Vector2(115, 30)
 shape = SubResource("CircleShape2D_qhqgy")
 one_way_collision_margin = 0.0
