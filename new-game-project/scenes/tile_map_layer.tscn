@@ -1,6 +1,7 @@
-[gd_scene load_steps=37 format=4 uid="uid://cpyt4vr5pwvrw"]
+[gd_scene load_steps=38 format=4 uid="uid://cpyt4vr5pwvrw"]
 
 [ext_resource type="Texture2D" uid="uid://14opk3yuwp45" path="res://cooltext508947493779962.png" id="1_05o72"]
+[ext_resource type="Texture2D" uid="uid://bin7y2hkmikcr" path="res://pixel-art-forest-platformer-tileset/Background/Bright/sky.png" id="1_n6w5y"]
 [ext_resource type="PackedScene" uid="uid://ywx4w5w3poxj" path="res://scenes/player.tscn" id="1_okeva"]
 [ext_resource type="Texture2D" uid="uid://dprlc54wyt870" path="res://pixel-art-forest-platformer-tileset/Tiles/Ground_grass_0022_tile.png" id="1_wipo8"]
 [ext_resource type="Texture2D" uid="uid://sptscju5118f" path="res://pixel-art-forest-platformer-tileset/Tiles/Ground_grass_0000_tile.png" id="2_46cd8"]
@@ -509,16 +510,35 @@ sources/0 = SubResource("TileSetAtlasSource_xuhxa")
 sources/1 = SubResource("TileSetAtlasSource_kremv")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_spx07"]
-size = Vector2(3378, 20)
+size = Vector2(5943.5, 20)
 
 [node name="Node2D" type="Node2D"]
+
+[node name="Node2Dsky" type="Node2D" parent="."]
+
+[node name="Sky" type="Sprite2D" parent="Node2Dsky"]
+position = Vector2(6336, 74)
+scale = Vector2(17.8396, 1.21667)
+texture = ExtResource("1_n6w5y")
+
+[node name="Sky2" type="Sprite2D" parent="Node2Dsky"]
+position = Vector2(9003.27, 1475.14)
+rotation = 3.14159
+scale = Vector2(12.3092, 3.98015)
+texture = ExtResource("1_n6w5y")
+
+[node name="Sky3" type="Sprite2D" parent="Node2Dsky"]
+position = Vector2(4109.3, -1212.41)
+rotation = 3.14159
+scale = Vector2(13.2015, 3.55573)
+texture = ExtResource("1_n6w5y")
 
 [node name="Cooltext508947493779962" type="Sprite2D" parent="."]
 position = Vector2(12910, 569)
 texture = ExtResource("1_05o72")
 
 [node name="player" parent="." groups=["player_edited_code"] instance=ExtResource("1_okeva")]
-position = Vector2(545, 227)
+position = Vector2(-494, -60)
 
 [node name="Camera2D" type="Camera2D" parent="player"]
 
@@ -554,10 +574,10 @@ position = Vector2(1834, -92.5)
 position = Vector2(5164, 2558)
 
 [node name="Marker2Ddestination" parent="portal2fallbarrier" index="2"]
-position = Vector2(-2832, -1478)
+position = Vector2(-2843, -1950)
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="portal2fallbarrier"]
-position = Vector2(734, -601.5)
+position = Vector2(2016.75, -601.5)
 shape = SubResource("RectangleShape2D_spx07")
 
 [node name="Node2Dcoin" type="Node2D" parent="."]
