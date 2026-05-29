@@ -32,7 +32,7 @@ func update_state():
 			print("falling")
 			anim_state = state.jumpdown
 
-func _process(delta):
+func _process(_delta):
 	if not camera_frozen:
 		var cam = $Camera2D
 		if cam:

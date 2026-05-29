@@ -516,6 +516,12 @@ size = Vector2(5943.5, 20)
 
 [node name="Node2Dsky" type="Node2D" parent="."]
 
+[node name="Sky3" type="Sprite2D" parent="Node2Dsky"]
+position = Vector2(4109.3, -692.34)
+rotation = -3.14159
+scale = Vector2(13.2015, 12.0229)
+texture = ExtResource("1_n6w5y")
+
 [node name="Sky" type="Sprite2D" parent="Node2Dsky"]
 position = Vector2(6336, 74)
 scale = Vector2(17.8396, 1.21667)
@@ -527,10 +533,10 @@ rotation = 3.14159
 scale = Vector2(12.3092, 3.98015)
 texture = ExtResource("1_n6w5y")
 
-[node name="Sky3" type="Sprite2D" parent="Node2Dsky"]
-position = Vector2(4109.3, -1212.41)
+[node name="Sky4" type="Sprite2D" parent="Node2Dsky"]
+position = Vector2(6335, -583)
 rotation = 3.14159
-scale = Vector2(13.2015, 3.55573)
+scale = Vector2(17.8396, 1.21667)
 texture = ExtResource("1_n6w5y")
 
 [node name="Cooltext508947493779962" type="Sprite2D" parent="."]
